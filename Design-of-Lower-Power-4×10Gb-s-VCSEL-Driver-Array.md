@@ -1,5 +1,11 @@
 **Abstract:**  
 Simulated results show that each channel works at 10Gb/s(12.5Gb/s max) under a supply voltage of **1.8 V**.The power dissipation of each channel is only **50mW**.**0.18um **CMOS technology.  
 **Architecture of the VCSEL driver**     
+![1](https://github.com/Darlinggzt/LDD/blob/master/VCSEL%20Driver.png)  
+Fig.1  Block Diagram of VCSEL Driver  
+The VCSEL Driver incorporates two pre-amplifier and main driver.The two pre-amplifiers are cascaded to best high frequency.   
+There have been several traditional ways to reduce the impact of parasitic capacitance and to enhance the bandwidth of the pre-amplifier  
+**1.Using source followers to enhance bangwidth**  
+   
  
  
