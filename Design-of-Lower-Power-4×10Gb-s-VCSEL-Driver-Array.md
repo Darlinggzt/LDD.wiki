@@ -16,6 +16,10 @@ is to connect a **passive inductance** in series with load resistance.
 ![4](https://github.com/Darlinggzt/Image/blob/master/Analysis%20of%20passive%20inductor.png)  
 Fig.4 Analysis of shunt-peaking  
 **3.Cascading low load resistance amplifier to enhance bandwidth**  
+![5](https://github.com/Darlinggzt/LDD/blob/master/Cascade.png)  
+Fig.5 Cascading low load resistance amplifier  
+Low load resistance can effectively enhance the bandwidth of the preamplifier. Although low load resistance reduces the voltage gain of each stage at the same time, it can be compensated by adding extra stages.  
+**Reference**  
 
    
  
