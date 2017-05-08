@@ -14,6 +14,9 @@ source followers are used as loads of the differential amplifiers. On the one ha
 Fig.3 Shunt-peaking  
 is to connect a **passive inductance** in series with load resistance.  
 ![4](https://github.com/Darlinggzt/Image/blob/master/Analysis%20of%20passive%20inductor.png)  
+Fig.4 Analysis of shunt-peaking  
+**3.Cascading low load resistance amplifier to enhance bandwidth**  
+
    
  
  
