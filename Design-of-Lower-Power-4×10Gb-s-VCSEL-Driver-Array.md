@@ -20,7 +20,7 @@ Fig.4 Analysis of shunt-peaking
 Fig.5 Cascading low load resistance amplifier  
 Low load resistance can effectively enhance the bandwidth of the preamplifier. Although low load resistance reduces the voltage gain of each stage at the same time, it can be compensated by adding extra stages.  
 **Reference**  
-
+<https://github.com/Darlinggzt/Blog/blob/master/Design%20of%20Lower%20Power%204%C3%9710Gbs%20VCSEL%20Driver.pdf>
    
  
  
