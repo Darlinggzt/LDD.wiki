@@ -8,7 +8,9 @@ There have been several traditional ways to reduce the impact of parasitic capac
 **1.Using source followers to enhance bangwidth**   
 ![2](https://github.com/Darlinggzt/LDD/blob/master/source%20following.png)   
 Fig.2 source followers  
-source followers are used as loads of the differential amplifiers. On the one hand, it **lowers the central voltage** of the output signals to a certain degree, on the other hand, it **reduces the output resistance of the previous stage** and thus enhances the bandwidth.    
+source followers are used as loads of the differential amplifiers. On the one hand, it **lowers the central voltage** of the output signals to a certain degree, on the other hand, it **reduces the output resistance of the previous stage** and thus enhances the bandwidth.   
+**2. Using shunt-peaking to enhance bandwidth**  
+
    
  
  
