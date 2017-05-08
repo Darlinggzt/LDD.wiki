@@ -5,7 +5,10 @@ Simulated results show that each channel works at 10Gb/s(12.5Gb/s max) under a s
 Fig.1  Block Diagram of VCSEL Driver  
 The VCSEL Driver incorporates two pre-amplifier and main driver.The two pre-amplifiers are cascaded to best high frequency.   
 There have been several traditional ways to reduce the impact of parasitic capacitance and to enhance the bandwidth of the pre-amplifier  
-**1.Using source followers to enhance bangwidth**  
+**1.Using source followers to enhance bangwidth**   
+![2](https://github.com/Darlinggzt/LDD/blob/master/source%20following.png)   
+Fig.2 source followers  
+source followers are used as loads of the differential amplifiers. On the one hand, it **lowers the central voltage** of the output signals to a certain degree, on the other hand, it **reduces the output resistance of the previous stage** and thus enhances the bandwidth.    
    
  
  
