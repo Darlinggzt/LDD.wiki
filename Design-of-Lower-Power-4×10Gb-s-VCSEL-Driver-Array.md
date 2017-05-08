@@ -10,7 +10,10 @@ There have been several traditional ways to reduce the impact of parasitic capac
 Fig.2 source followers  
 source followers are used as loads of the differential amplifiers. On the one hand, it **lowers the central voltage** of the output signals to a certain degree, on the other hand, it **reduces the output resistance of the previous stage** and thus enhances the bandwidth.   
 **2. Using shunt-peaking to enhance bandwidth**  
-
+![3](https://github.com/Darlinggzt/LDD/blob/master/Shunt-Peaking.png)  
+Fig.3 Shunt-peaking  
+is to connect a **passive inductance** in series with load resistance.  
+![4](https://github.com/Darlinggzt/Image/blob/master/Analysis%20of%20passive%20inductor.png)  
    
  
  
