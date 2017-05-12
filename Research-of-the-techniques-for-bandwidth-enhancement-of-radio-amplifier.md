@@ -20,4 +20,6 @@ Fig.4 Small sigal of CS
 Fig.5 Passive inductor amplifier  
 ![6](https://github.com/Darlinggzt/LDD/blob/master/small%20sigal%20of%20passive%20inductor.png)  
 Fig.6 Small sigal of passive inductor  
-  
+**Vout/Vin(w)=(gm(R+jwL))/(1+jwRC-w2LC)**  
+**由于负载电阻串联了一个电感多了一个极点和零点。由该电感引入一个零点,来消除了极点的影响,从而增大了带宽。**  
+ 
