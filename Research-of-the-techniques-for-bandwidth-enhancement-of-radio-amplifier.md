@@ -22,4 +22,15 @@ Fig.5 Passive inductor amplifier
 Fig.6 Small sigal of passive inductor  
 **Vout/Vin(w)=(gm(R+jwL))/(1+jwRC-w2LC)**  
 **由于负载电阻串联了一个电感多了一个极点和零点。由该电感引入一个零点,来消除了极点的影响,从而增大了带宽。**  
- 
+**2.3 Example**  
+![7](https://github.com/Darlinggzt/LDD/blob/master/LA_Stage1.png)  
+Fig.7 LA_stage1  
+![8](https://github.com/Darlinggzt/LDD/blob/master/LA_Stage2.png)  
+Fig.8 LA_stage2  
+第一级的上拉电阻是:424ohm,差分管w/l:10u/60n电流镜尾管:400u/300n;第二级的上拉电阻是:212ohm,差分管w/l:20u/60n,电流镜尾管:800u/300n
+你可以看到第二级的尾电流是第一级的1倍，差分管w/l也是1倍，上拉电阻是 1/2
+这样都成比例，好处是：
+**1、尾电流是一倍，但是电阻是1/2，这样直流点 （共模电平）每一级别都相同**  
+**2、上拉电阻变成1/2，但是 差分管的w/l 是原来1倍，这样每一级的增益也基本相同（大概）**  
+**3、级数越往后，一般来说越是尾电流增大，上拉电阻减小，差分管的w/l增大。 这样一来越往后面的级带宽越高（因为电阻越小），驱动能力越强。 这也是需要的，因为越往后面，下一级的差分管w/l也越大，也需要越强的驱动能力.**  
+每一级的尾电流分别是1.8 mA, 3.6 mA，每一级的增益大概都是2 
