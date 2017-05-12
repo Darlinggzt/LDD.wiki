@@ -1,6 +1,6 @@
 **Abstract:**  
 The Optical receiver's LA is a main amplifier which has the gain is 40-50dB,in order to restrain the nosie that from the back circuit.It corporates N amplifiers and DC-offset.and the structure includes inverse scaling(反比例级联)、inductor shunt-peaking、capacitance shunt-peaking and so on.  
-![1](https://github.com/Darlinggzt/LDD/blob/master/LA%20Structure.png)  
+![1](https://github.com/Darlinggzt/LDD/blob/master/LA_Structure.png)   
 Fig.1 LA_Structure  
 **1.Inverse Scaling**    
 ![2](https://github.com/Darlinggzt/LDD/blob/master/Inverse_scaling.png)  
@@ -12,7 +12,7 @@ gm是差分放大管的跨导,Ctot为该级的所有负载电容之和,包括输
 **2.1 CS amplifier**  
 ![3](https://github.com/Darlinggzt/LDD/blob/master/CS.png)  
 Fig.3 CS  
-https://github.com/Darlinggzt/LDD/blob/master/small%20sigal%20of%20CS.png  
+![4](https://github.com/Darlinggzt/LDD/blob/master/small%20sigal%20of%20CS.png)   
 Fig.4 Small sigal of CS  
 **Vout/Vin(w)=gmR/(1+jwRC)**        
   
