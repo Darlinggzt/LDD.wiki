@@ -6,5 +6,13 @@ Fig.1 LA_Structure
 ![2](https://github.com/Darlinggzt/LDD/blob/master/Inverse_scaling.png)  
 Fig.2 Inverse scaling structure  
 BW * Gain = gm/Ctot  
-gm是差分放大管的跨导,Ctot为该级的所有负载电容之和,包括输出电容Co,互连线电容Cw和下一级的输入电容Ci。如果每一级的NMOS管的宽度和电流源都按相同的比例变化,gm,Co和Ci也都按相同的比例变化,这样BW×Gain值其实没有改变。如果设计时,按一定的倍数逐级减小放大单元 MOS 管的尺寸, 这样每级放大单元所带的负载电容都相对减小,从而扩展了带宽,这就是所谓的反比例级联技术。  
+gm是差分放大管的跨导,Ctot为该级的所有负载电容之和,包括输出电容Co,互连线电容Cw和下一级的输入电容Ci。如果每一级的NMOS管的宽度和电流源都按相同的比例变化,gm,Co和Ci也都按相同的比例变化,这样BW×Gain值其实没有改变。如果设计时,按一定的倍数逐级减小放大单元MOS管的尺寸,这样每级放大单元所带的负载电容都相对减小,从而扩展了带宽,这就是所谓的反比例级联技术。  
+**Advantage:**只适用于输入电容比较大,而输出负载电容较小的情况下。反比例级联技术的优点是在不降低噪声性能的情况下,功耗只有原来的50%。  
+**2.Inductor shunt-peaking**  
+**2.1 CS amplifier**  
+![3](https://github.com/Darlinggzt/LDD/blob/master/CS.png)  
+Fig.3 CS  
+https://github.com/Darlinggzt/LDD/blob/master/small%20sigal%20of%20CS.png  
+Fig.4 Small sigal of CS  
+**Vout/Vin(w)=gmR/(1+jwRC)**        
   
