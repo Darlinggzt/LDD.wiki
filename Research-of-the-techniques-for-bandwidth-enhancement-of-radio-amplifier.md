@@ -39,8 +39,8 @@ Fig.8 LA_stage2
 Fig.9 Active inductor  
 ![10](https://github.com/Darlinggzt/LDD/blob/master/small%20sigal%20of%20active%20inductor.png)  
 Fig.10 small sigal of active inductor  
-**Zx=Vx/Ix=(1+sRCgs)/gm=1/gm+s(RCgs/gm)**  
-![11](https://github.com/Darlinggzt/LDD/blob/master/active%20inductor%20of%20LA.png)  
-Fig.11 active inductor of LA  
+**Zx=Vx/Ix=(1+sRCgs)/gm=1/gm+s(RCgs/gm)**    
+![11](https://github.com/Darlinggzt/LDD/blob/master/active%20inductor%20of%20LA.png)    
+Fig.11 active inductor of LA    
 有源电感的缺点是使用NMOS管而引入的噪声和NMOS管的阈值电压引起的压降,而MOS管体效应会使该压降变得更严重。这样
 就限制了输出信号的摆幅,这个问题可以通过使用**双电源或在电路中增加一个升压电路**来实现。 
